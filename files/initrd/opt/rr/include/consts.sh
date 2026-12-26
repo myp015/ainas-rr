@@ -8,7 +8,7 @@
 
 # shellcheck disable=SC2034
 
-RR_VERSION="26.11.5"
+RR_VERSION="26.12.0"
 RR_RELEASE=""
 RR_TITLE="AiNas_RR v${RR_VERSION}"
 
